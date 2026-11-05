@@ -586,8 +586,6 @@ def assemble_final_video(video_path: Path, durations: dict):
     # Clean output files
     if OUT_MP4.exists():
         OUT_MP4.unlink()
-    if DEMO_COPY_MP4.exists():
-        DEMO_COPY_MP4.unlink()
 
     # Mux with H.264, trim initial 0.2s pre-roll, and apply a 0.5s fade-in from black
     cmd = [
